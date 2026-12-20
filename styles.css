@@ -323,6 +323,10 @@ body {
     flex-shrink: 0;
 }
 
+.account-actions[hidden] {
+    display: none;
+}
+
 .account-button {
     padding: 7px 10px;
     color: var(--text);
